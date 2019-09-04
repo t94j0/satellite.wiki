@@ -18,7 +18,7 @@
 
 ## macOS
 
-If you're running macOS on a server, bless your heart
+If you're running macOS for payload hosting, bless your heart
 
 1. Install [HomeBrew](https://brew.sh)
 

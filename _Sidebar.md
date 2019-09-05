@@ -1,0 +1,1 @@
+* [Installation](https://github.com/t94j0/satellite/wiki/Installation)

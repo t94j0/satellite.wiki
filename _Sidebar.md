@@ -1,0 +1,5 @@
+* [Home](https://github.com/t94j0/satellite/wiki)
+* [Installation](https://github.com/t94j0/satellite/wiki/Installation)
+* [Server Configuration](https://github.com/t94j0/satellite/wiki/Server-Configuration)
+* [Route Configuration](https://github.com/t94j0/satellite/wiki/Route-Configuration)
+* [Management API](https://github.com/t94j0/satellite/wiki/Management-API)

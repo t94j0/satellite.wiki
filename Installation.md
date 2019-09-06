@@ -39,7 +39,24 @@ If you're running macOS for payload hosting, bless your heart
 
 `go get -u github.com/t94j0/satellite`
 
-3. Run satellite
+3. Create configuration and web root directories
+
+```
+mkdir -p /etc/satellite/keys
+mkdir -p /var/www/html
+```
+
+4. Generate self-signed SSL certificate
+
+```
+openssl req -nodes -new -x509 -subj "/C=US/ST=SC/L=Charleston/O=Hacker/CN=satellite" -keyout /etc/satellite/keys/key.pem -out /etc/satellite/keys/cert.pem -days 365
+```
+
+5. Copy example server configuration to configuration directory
+
+`curl https://raw.githubusercontent.com/t94j0/satellite/master/.config/etc/satellite/config.yml > /etc/satellite/config.yml`
+
+6. Run satellite
 
 `satellite`
 

@@ -1,3 +1,5 @@
+I currently only build the deb, rpm, and homebrew config files. If none of these suit your esoteric package manager, build from source.
+
 ## Debian/Ubuntu/Other DEB distros
 
 1. Download DEB package from [releases](https://github.com/t94j0/satellite/releases)

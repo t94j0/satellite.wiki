@@ -1,4 +1,4 @@
-## Debian/Ubuntu
+## Debian/Ubuntu/Other DEB distros
 
 1. Download DEB package from [releases](https://github.com/t94j0/satellite/releases)
 

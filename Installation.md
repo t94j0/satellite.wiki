@@ -56,10 +56,6 @@ openssl req -nodes -new -x509 -subj "/C=US/ST=SC/L=Charleston/O=Hacker/CN=satell
 
 `curl https://raw.githubusercontent.com/t94j0/satellite/master/.config/etc/satellite/config.yml > /etc/satellite/config.yml`
 
-6. Run satellite
-
-`satellite`
-
 
 ### Notes
 

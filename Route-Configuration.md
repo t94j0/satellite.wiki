@@ -259,3 +259,28 @@ Pulls credentials from POST or PUT request and dumps it to `credential_capture.f
 credential_capture:
   file_output: /tmp/creds
 ```
+
+## authorized_countries
+
+Uses the [MaxMind GeoIP2](https://www.maxmind.com/en/geoip2-databases) country database to only allow access to specific countries. The ISO 3116 country codes which can be used are listed [here](https://dev.maxmind.com/geoip/legacy/codes/iso3166/).
+
+### Example
+
+```yaml
+geoip:
+  authorized_countries:
+    - US
+    - CA
+```
+
+## blacklist_countries
+
+Uses the [MaxMind GeoIP2](https://www.maxmind.com/en/geoip2-databases) country database to deny access to specific countries. The ISO 3116 country codes which can be used are listed [here](https://dev.maxmind.com/geoip/legacy/codes/iso3166/).
+
+### Example
+
+```yaml
+geoip:
+  blacklist_countries:
+    - CA
+```

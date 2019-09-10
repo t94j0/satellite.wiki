@@ -170,7 +170,7 @@ geoip:
 
 ## content_type
 
-Sets the Content-Type for the payload being served. More information about the Content-Type header can be found [here][contenttype]
+Sets the Content-Type for the payload being served. More information about the Content-Type header can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type)
 
 ### Example
 

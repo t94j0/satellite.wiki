@@ -94,7 +94,7 @@ Hacked: yes
 
 ## authorized_ja3
 
-Authorized JA3 hashes to access the file. More information about JA3 can be found [here][ja3].
+Authorized JA3 hashes to access the file. More information about JA3 can be found [here](https://github.com/salesforce/ja3).
 
 ### Example
 

@@ -7,7 +7,7 @@ Along with those files, optionally create a `<payload_name>.info` file. For exam
 
 # Filtering Options
 
-Below is a list of filtering options which can be used in `.info` files.
+Below is a list of filtering options which can be used in `.info` files and the global conditional configuration directory.
 
 ## serve
 
@@ -283,4 +283,25 @@ Pulls credentials from POST or PUT request and dumps it to `credential_capture.f
 ```yaml
 credential_capture:
   file_output: /tmp/creds
+```
+
+# Global Conditionals
+
+You can apply these conditional configurations for all routes using the global conditionals directory. By default, the directory is `<server_root>/conditions`. If your server root is set to `/etc/satellite`, your global conditionals directory would be `/etc/satellite/conditions`.
+
+## Example
+
+If you were to have a list of user agents that are known to be associated with a target CIRT as well as a list of IPs associated with ProofPoint, then you could create two files: `example_cirt_ua.yml` and `proofpoint_ip.yml`. Now, when you can share the `proofpoint_ip.yml` with Twitter, others can download and use it with ease.
+
+```yml
+# /etc/satellite/conditions/proofpoint_ip.yml
+blacklist_iprange:
+  - 127.0.0.1
+  - 127.0.0.2
+```
+
+```yml
+# /etc/satellite/conditions/example_cirt_ua.yml
+blacklist_useragents:
+  - ExampleBot-CIRT
 ```

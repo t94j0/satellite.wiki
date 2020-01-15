@@ -33,8 +33,8 @@ All user agents with the string `Linux` will be allowed as well as the iPhone us
 ```yaml
 authorized_useragents:
   - Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0 Mobile/15E148 Safari/604.1
-  - *Linux*
-  - ^Moz*ll*$
+  - ".*Linux.*"
+  - "^Moz*ll*$"
 ```
 
 ## blacklist_useragents

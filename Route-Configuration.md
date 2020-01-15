@@ -132,7 +132,7 @@ second.info
 
 ```yaml
 prereq:
-  - /index
+  - /first
 ```
 
 payload.info

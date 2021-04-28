@@ -48,6 +48,34 @@ blacklist_useragents:
   - Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0 Mobile/15E148 Safari/604.1
 ```
 
+## authorized_useragents_glob
+
+List of User Agent strings to allow. This is a [glob](https://github.com/gobwas/glob) search
+
+### Example
+
+All user agents with the string `Linux` will be allowed as well as the iPhone user agent.
+
+
+```yaml
+authorized_useragents_glob:
+  - Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0 Mobile/15E148 Safari/604.1
+  - "*Linux*"
+  - "Moz*ll*"
+```
+
+## blacklist_useragents_glob
+
+List of User Agent strings to block. This is a [glob](https://github.com/gobwas/glob) search.
+
+### Example
+
+```yaml
+blacklist_useragents_glob:
+  - Mozilla/5.0 (iPhone; CPU iPhone OS 12_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.0 Mobile/15E148 Safari/604.1
+  - *Mozilla*
+```
+
 ## authorized_iprange
 
 List of IPs or IP ranges who are allowed to view a file

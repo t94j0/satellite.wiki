@@ -4,6 +4,20 @@ In the `server_root` directory chosen during the [server configuration](https://
 
 Along with those files, optionally create a `<payload_name>.info` file. For example, if you want to host a payload called `index.html`, make `index.html.info`. `.info` files are YML which contain filtering information for the payload you are hosting.
 
+Instead of `.info` files, you can also use a single file in the server root called pathList.yml. It uses the same format as .info files except as a list instead of a single object. Make sure to add the `path` and `hosted_file` parameters since those are automatically populated only when using .info files.
+
+## Example pathList.yml
+
+```
+- path: /test.html
+  hosted_file: folder1/test.html
+
+- path: /cond.html
+  hosted_file: cond.html
+  authorized_useragents:
+    - .*Mozilla.*
+```
+
 
 # Filtering Options
 
